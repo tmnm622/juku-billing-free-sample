@@ -21,7 +21,7 @@
 - 下書きを作った生徒への日時記録による、下書きの二重作成防止
 - 導入手順（setup）と検証記録つき
 
-製品版「月謝・請求管理キット」（¥1,500）： https://tomonakamura622.booth.pm/items/9238085
+製品版「月謝・請求管理キット」（¥1,500）： https://juku-jidoka-lab.booth.pm/items/9275991
 
 ## 導入手順
 
